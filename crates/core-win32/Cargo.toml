@@ -1,0 +1,13 @@
+[package]
+name = "core-win32"
+description = "RustBar safe Rust abstractions over the Win32 shell, AppBar, DWM, tray, Core Audio and Direct2D APIs."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[dependencies]
+windows.workspace = true
+windows-sys.workspace = true

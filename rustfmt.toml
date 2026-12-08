@@ -1,0 +1,10 @@
+# RustBar rustfmt configuration — stable-only options on purpose so
+# `cargo fmt --check` behaves identically in CI and on a fresh checkout.
+edition = "2024"
+max_width = 100
+hard_tabs = false
+tab_spaces = 4
+newline_style = "Windows"
+use_small_heuristics = "Default"
+reorder_imports = true
+reorder_modules = true

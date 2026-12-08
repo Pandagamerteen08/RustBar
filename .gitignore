@@ -1,0 +1,46 @@
+# Rust build output
+/target/
+**/target/
+**/*.rs.bk
+
+# Cargo.lock is intentionally COMMITTED for reproducible RustBar.exe builds.
+# Do not add Cargo.lock to this file.
+
+# Local release staging: binaries are produced by `cargo build --release`;
+# only dist/*.exe and dist/*.sha256 are meant to be committed.
+dist/*.pdb
+dist/*.ilk
+dist/*.exp
+dist/*.lib
+dist/staging/
+
+# Local machine recovery vaults and registry snapshots (never commit user state)
+Recovery-Vault/
+**/Recovery-Vault/
+*.reg
+*.reg.bak
+snapshots/
+
+# RustBar local logs and crash dumps
+*.log
+logs/
+*.dmp
+
+# IDE and editor state
+.vscode/
+.idea/
+*.suo
+*.user
+*.swp
+*~
+
+# Windows noise
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+$RECYCLE.BIN/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example

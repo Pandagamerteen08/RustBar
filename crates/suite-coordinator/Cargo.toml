@@ -1,0 +1,18 @@
+[package]
+name = "suite-coordinator"
+description = "RustBar.exe: the suite supervisor that launches the bar, notch and settings hub, owns IPC, and guarantees stock-taskbar recovery."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[[bin]]
+name = "RustBar"
+path = "src/main.rs"
+
+[dependencies]
+core-win32.workspace = true
+core-theme.workspace = true
+windows.workspace = true

@@ -1,0 +1,14 @@
+[package]
+name = "core-restore"
+description = "RustBar System Restore Point and Recovery Vault engine: checkpoint creation, registry snapshots, manifest indexing, one-click rollback."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[dependencies]
+core-win32.workspace = true
+serde.workspace = true
+serde_json.workspace = true
