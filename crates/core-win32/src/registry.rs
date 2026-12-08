@@ -86,7 +86,9 @@ pub fn read(path: &str, name: &str) -> Option<Value> {
     }
     if kind == REG_SZ {
         let units: Vec<u16> = buf
-            .as_chunks::<2>().0.iter()
+            .as_chunks::<2>()
+            .0
+            .iter()
             .map(|c| u16::from_le_bytes([c[0], c[1]]))
             .collect();
         Some(Value::Sz(crate::from_wide(&units)))

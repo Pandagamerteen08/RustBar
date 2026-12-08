@@ -25,7 +25,6 @@ pub enum MultiMonitor {
     PerDisplayWindows,
 }
 
-
 /// Where the bar is docked. Strings keep the JSON readable and stable.
 #[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
 #[serde(default)]
@@ -156,7 +155,6 @@ pub enum NotchMode {
     ExpandedHub,
 }
 
-
 #[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
 #[serde(default)]
 pub struct NotchSettings {
@@ -193,7 +191,6 @@ pub enum Granularity {
     /// One checkpoint per individual change.
     PerStep,
 }
-
 
 impl Granularity {
     pub fn label(self) -> &'static str {

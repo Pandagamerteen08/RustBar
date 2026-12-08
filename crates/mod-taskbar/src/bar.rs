@@ -904,9 +904,10 @@ impl App {
             }
         }
         if let Some(popup) = &mut self.popup
-            && popup.is_visible() {
-                popup.tick();
-            }
+            && popup.is_visible()
+        {
+            popup.tick();
+        }
         self.bar.invalidate();
     }
 }

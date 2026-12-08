@@ -238,9 +238,10 @@ impl Popup {
             28.0 * scale,
         );
         if ui.button(renderer, 1, mute_button, mute_label)
-            && let Some(endpoint) = &self.endpoint {
-                self.muted = endpoint.toggle_mute();
-            }
+            && let Some(endpoint) = &self.endpoint
+        {
+            self.muted = endpoint.toggle_mute();
+        }
         y += 30.0 * scale;
 
         let mut volume = self.volume;

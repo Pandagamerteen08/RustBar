@@ -587,11 +587,12 @@ impl App {
                 for page in matches {
                     let row = Bounds::new(content_x, ry, content_w, 44.0 * scale);
                     if ui.button(renderer, 500 + ry as u64, row, page.title)
-                        && let Some(index) = PAGES.iter().position(|p| p.id == page.id) {
-                            self.page = index;
-                            self.scroll = 0.0;
-                            self.query.clear();
-                        }
+                        && let Some(index) = PAGES.iter().position(|p| p.id == page.id)
+                    {
+                        self.page = index;
+                        self.scroll = 0.0;
+                        self.query.clear();
+                    }
                     ry += 48.0 * scale;
                 }
                 renderer.end();

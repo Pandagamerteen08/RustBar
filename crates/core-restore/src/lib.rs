@@ -349,9 +349,10 @@ impl RecoveryVault {
                 .to_string(),
         };
         if let Ok(value) = serde_json::from_str::<serde_json::Value>(&stdout)
-            && let Some(sequence) = value.get("SequenceNumber").and_then(|v| v.as_u64()) {
-                point.sequence = Some(sequence as u32);
-            }
+            && let Some(sequence) = value.get("SequenceNumber").and_then(|v| v.as_u64())
+        {
+            point.sequence = Some(sequence as u32);
+        }
         let mut manifest = self.manifest();
         manifest.restore_points.push(point.clone());
         let _ = self.save_manifest(&manifest);
